@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <Version>0.1.0-wip</Version>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="smoke/**/*.cs" />
+    <PackageReference Include="NAudio.Wasapi" Version="2.2.1" />
+    <None Update="LICENSE.airpods-connect" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

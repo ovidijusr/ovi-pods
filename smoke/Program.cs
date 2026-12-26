@@ -1,0 +1,10 @@
+using Windows.Media.Playback;
+using Windows.Media.Core;
+using var player=new MediaPlayer();
+player.IsMuted=true;
+player.Source=MediaSource.CreateFromUri(new Uri(Path.Combine(AppContext.BaseDirectory,"silent.mp4")));
+player.Play();
+await Task.Delay(4000);
+File.WriteAllText(Path.Combine(AppContext.BaseDirectory,"result.txt"),player.PlaybackSession.PlaybackState.ToString());
+player.Pause();
+await Task.Delay(2000);

@@ -1,0 +1,9 @@
+bin/
+obj/
+app/
+.vs/
+*.user
+*.log
+*.mp4
+.DS_Store
+/ovi-probe.ps1
